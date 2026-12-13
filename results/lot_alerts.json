@@ -1,0 +1,1362 @@
+[
+  {
+    "lot": "lot10182",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot10188",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot10395",
+    "dominant_pattern": "Center",
+    "wafers": 12,
+    "pattern_count": 12,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot11150",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot11855",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot11857",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 9,
+    "pattern_count": 9,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot11877",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot11880",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot11971",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12743",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 9,
+    "pattern_count": 9,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12745",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12746",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12749",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 10,
+    "pattern_count": 10,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12750",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12754",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 9,
+    "pattern_count": 9,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12760",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12767",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12769",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12906",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 10,
+    "pattern_count": 10,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot12910",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot13502",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot13709",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot13717",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot13964",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot13966",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot13969",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14325",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14329",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14393",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14395",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14492",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14524",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14760",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot14775",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot15000",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 9,
+    "pattern_count": 9,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot15009",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot15045",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot15130",
+    "dominant_pattern": "Random",
+    "wafers": 21,
+    "pattern_count": 21,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot16599",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot16600",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot16602",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot16607",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot17148",
+    "dominant_pattern": "Donut",
+    "wafers": 10,
+    "pattern_count": 10,
+    "share": 1.0,
+    "hint": "环状失效，可能与旋转涂布、边缘工艺或温场分布相关，需核查"
+  },
+  {
+    "lot": "lot17292",
+    "dominant_pattern": "Scratch",
+    "wafers": 12,
+    "pattern_count": 12,
+    "share": 1.0,
+    "hint": "划痕状失效，可能与搬运、机械臂或清洗刷相关，需核查"
+  },
+  {
+    "lot": "lot17964",
+    "dominant_pattern": "Center",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot18375",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot19839",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot19842",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot20134",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot20569",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot20731",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 9,
+    "pattern_count": 9,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot20909",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 9,
+    "pattern_count": 9,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2149",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot21559",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot21578",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot21748",
+    "dominant_pattern": "Random",
+    "wafers": 10,
+    "pattern_count": 10,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot21777",
+    "dominant_pattern": "Random",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot22260",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot22474",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot22476",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot22478",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 10,
+    "pattern_count": 10,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot22479",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 10,
+    "pattern_count": 10,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot22480",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot22486",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot23099",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot23101",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot23102",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot23103",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot24232",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot24235",
+    "dominant_pattern": "Center",
+    "wafers": 11,
+    "pattern_count": 11,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot2426",
+    "dominant_pattern": "Random",
+    "wafers": 9,
+    "pattern_count": 9,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot2434",
+    "dominant_pattern": "Random",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot24340",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot2499",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2501",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2505",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2507",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2509",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 10,
+    "pattern_count": 10,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2513",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2515",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot2756",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot293",
+    "dominant_pattern": "Loc",
+    "wafers": 21,
+    "pattern_count": 21,
+    "share": 1.0,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot35899",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot35944",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot35960",
+    "dominant_pattern": "Center",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot35962",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot35965",
+    "dominant_pattern": "Center",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36546",
+    "dominant_pattern": "Center",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36565",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36633",
+    "dominant_pattern": "Center",
+    "wafers": 11,
+    "pattern_count": 11,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36667",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36696",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36710",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36781",
+    "dominant_pattern": "Center",
+    "wafers": 12,
+    "pattern_count": 12,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36812",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36825",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36838",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36857",
+    "dominant_pattern": "Center",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36913",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36930",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot36974",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot37013",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot38810",
+    "dominant_pattern": "Random",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot39440",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot39479",
+    "dominant_pattern": "Center",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot39511",
+    "dominant_pattern": "Center",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot39610",
+    "dominant_pattern": "Center",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot39611",
+    "dominant_pattern": "Center",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot44166",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 7,
+    "pattern_count": 7,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot44167",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot44169",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot44786",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot44802",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot45729",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot46117",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 11,
+    "pattern_count": 11,
+    "share": 1.0,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot5648",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot6467",
+    "dominant_pattern": "Loc",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot7747",
+    "dominant_pattern": "Donut",
+    "wafers": 11,
+    "pattern_count": 11,
+    "share": 1.0,
+    "hint": "环状失效，可能与旋转涂布、边缘工艺或温场分布相关，需核查"
+  },
+  {
+    "lot": "lot8269",
+    "dominant_pattern": "Random",
+    "wafers": 8,
+    "pattern_count": 8,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot8270",
+    "dominant_pattern": "Random",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot9146",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot9147",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot9152",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 6,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot9333",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 5,
+    "share": 1.0,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot18905",
+    "dominant_pattern": "Center",
+    "wafers": 15,
+    "pattern_count": 14,
+    "share": 0.933,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot44803",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 11,
+    "pattern_count": 10,
+    "share": 0.909,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot15851",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 10,
+    "pattern_count": 9,
+    "share": 0.9,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot45642",
+    "dominant_pattern": "Center",
+    "wafers": 10,
+    "pattern_count": 9,
+    "share": 0.9,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot534",
+    "dominant_pattern": "Donut",
+    "wafers": 10,
+    "pattern_count": 9,
+    "share": 0.9,
+    "hint": "环状失效，可能与旋转涂布、边缘工艺或温场分布相关，需核查"
+  },
+  {
+    "lot": "lot14756",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 9,
+    "pattern_count": 8,
+    "share": 0.889,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot24635",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 9,
+    "pattern_count": 8,
+    "share": 0.889,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot45631",
+    "dominant_pattern": "Center",
+    "wafers": 9,
+    "pattern_count": 8,
+    "share": 0.889,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot1288",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 8,
+    "pattern_count": 7,
+    "share": 0.875,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot15785",
+    "dominant_pattern": "Center",
+    "wafers": 8,
+    "pattern_count": 7,
+    "share": 0.875,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot23943",
+    "dominant_pattern": "Center",
+    "wafers": 8,
+    "pattern_count": 7,
+    "share": 0.875,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot17127",
+    "dominant_pattern": "Donut",
+    "wafers": 13,
+    "pattern_count": 11,
+    "share": 0.846,
+    "hint": "环状失效，可能与旋转涂布、边缘工艺或温场分布相关，需核查"
+  },
+  {
+    "lot": "lot11590",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 6,
+    "pattern_count": 5,
+    "share": 0.833,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot17102",
+    "dominant_pattern": "Random",
+    "wafers": 12,
+    "pattern_count": 10,
+    "share": 0.833,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot36497",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 6,
+    "pattern_count": 5,
+    "share": 0.833,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot36994",
+    "dominant_pattern": "Center",
+    "wafers": 6,
+    "pattern_count": 5,
+    "share": 0.833,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot42374",
+    "dominant_pattern": "Loc",
+    "wafers": 6,
+    "pattern_count": 5,
+    "share": 0.833,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot17149",
+    "dominant_pattern": "Donut",
+    "wafers": 10,
+    "pattern_count": 8,
+    "share": 0.8,
+    "hint": "环状失效，可能与旋转涂布、边缘工艺或温场分布相关，需核查"
+  },
+  {
+    "lot": "lot23648",
+    "dominant_pattern": "Center",
+    "wafers": 10,
+    "pattern_count": 8,
+    "share": 0.8,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot43567",
+    "dominant_pattern": "Loc",
+    "wafers": 5,
+    "pattern_count": 4,
+    "share": 0.8,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot45756",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 5,
+    "pattern_count": 4,
+    "share": 0.8,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot7238",
+    "dominant_pattern": "Loc",
+    "wafers": 5,
+    "pattern_count": 4,
+    "share": 0.8,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot45634",
+    "dominant_pattern": "Random",
+    "wafers": 19,
+    "pattern_count": 15,
+    "share": 0.789,
+    "hint": "随机散布失效，可能与随机颗粒污染或电测噪声相关，需核查"
+  },
+  {
+    "lot": "lot44168",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 9,
+    "pattern_count": 7,
+    "share": 0.778,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot45254",
+    "dominant_pattern": "Loc",
+    "wafers": 7,
+    "pattern_count": 5,
+    "share": 0.714,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot45641",
+    "dominant_pattern": "Center",
+    "wafers": 14,
+    "pattern_count": 10,
+    "share": 0.714,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot16298",
+    "dominant_pattern": "Loc",
+    "wafers": 6,
+    "pattern_count": 4,
+    "share": 0.667,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot26083",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 6,
+    "pattern_count": 4,
+    "share": 0.667,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot17116",
+    "dominant_pattern": "Donut",
+    "wafers": 11,
+    "pattern_count": 7,
+    "share": 0.636,
+    "hint": "环状失效，可能与旋转涂布、边缘工艺或温场分布相关，需核查"
+  },
+  {
+    "lot": "lot45316",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 8,
+    "pattern_count": 5,
+    "share": 0.625,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot40495",
+    "dominant_pattern": "Loc",
+    "wafers": 5,
+    "pattern_count": 3,
+    "share": 0.6,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot42366",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 5,
+    "pattern_count": 3,
+    "share": 0.6,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot43984",
+    "dominant_pattern": "Edge-Ring",
+    "wafers": 5,
+    "pattern_count": 3,
+    "share": 0.6,
+    "hint": "边缘环状失效，可能与刻蚀/清洗的边缘效应或边缘去除工艺相关，需核查"
+  },
+  {
+    "lot": "lot44804",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 5,
+    "pattern_count": 3,
+    "share": 0.6,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot45314",
+    "dominant_pattern": "Edge-Loc",
+    "wafers": 5,
+    "pattern_count": 3,
+    "share": 0.6,
+    "hint": "边缘局部失效，可能与边缘清洗、夹持或对准相关，需核查"
+  },
+  {
+    "lot": "lot45647",
+    "dominant_pattern": "Center",
+    "wafers": 10,
+    "pattern_count": 6,
+    "share": 0.6,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot38711",
+    "dominant_pattern": "Center",
+    "wafers": 7,
+    "pattern_count": 4,
+    "share": 0.571,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot45638",
+    "dominant_pattern": "Center",
+    "wafers": 9,
+    "pattern_count": 5,
+    "share": 0.556,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot15069",
+    "dominant_pattern": "Loc",
+    "wafers": 10,
+    "pattern_count": 5,
+    "share": 0.5,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot45708",
+    "dominant_pattern": "Loc",
+    "wafers": 6,
+    "pattern_count": 3,
+    "share": 0.5,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot45931",
+    "dominant_pattern": "Loc",
+    "wafers": 6,
+    "pattern_count": 3,
+    "share": 0.5,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot46106",
+    "dominant_pattern": "Loc",
+    "wafers": 6,
+    "pattern_count": 3,
+    "share": 0.5,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot42203",
+    "dominant_pattern": "Loc",
+    "wafers": 7,
+    "pattern_count": 3,
+    "share": 0.429,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  },
+  {
+    "lot": "lot23498",
+    "dominant_pattern": "Center",
+    "wafers": 5,
+    "pattern_count": 2,
+    "share": 0.4,
+    "hint": "中心区域集中失效，可能与沉积/涂布均匀性或中心工艺参数相关，需结合机台日志核查"
+  },
+  {
+    "lot": "lot42289",
+    "dominant_pattern": "Donut",
+    "wafers": 5,
+    "pattern_count": 2,
+    "share": 0.4,
+    "hint": "环状失效，可能与旋转涂布、边缘工艺或温场分布相关，需核查"
+  },
+  {
+    "lot": "lot45399",
+    "dominant_pattern": "Loc",
+    "wafers": 5,
+    "pattern_count": 2,
+    "share": 0.4,
+    "hint": "局部聚集失效，可能与局部污染、颗粒或局部工艺异常相关，需核查"
+  }
+]

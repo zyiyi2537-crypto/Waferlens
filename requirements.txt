@@ -1,0 +1,11 @@
+# Verified on this machine (Python 3.12, system pandas built for numpy 1.26):
+# numpy must stay 1.26.x or the system pandas binary breaks.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+scikit-learn==1.5.2
+matplotlib==3.6.3
+pillow==10.2.0
+h5py==3.12.1  # .mat (HDF5) 路线用；已验证与 numpy==1.26.4 共存
+# Phase 2 (CNN route, runs on GitHub Actions / a normal host, not this VM):
+# torch>=2.0

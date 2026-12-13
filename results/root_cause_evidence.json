@@ -1,0 +1,258 @@
+{
+  "dataset": "WM-811K",
+  "phase_of_evidence": 1,
+  "phase_of_this_report": 3,
+  "model": "RandomForest（手工几何特征）",
+  "split": "lot-disjoint（GroupShuffleSplit 按 Lot 切分，训练/测试 Lot 交集为 0）",
+  "test_wafers": 3917,
+  "test_lots": 1839,
+  "macro_f1": 0.8142,
+  "per_class": {
+    "Center": {
+      "recall": 0.9331,
+      "recall_pct": "93.3%",
+      "precision": 0.9048,
+      "support": 703
+    },
+    "Donut": {
+      "recall": 0.8,
+      "recall_pct": "80.0%",
+      "precision": 0.8739,
+      "support": 130
+    },
+    "Edge-Loc": {
+      "recall": 0.8252,
+      "recall_pct": "82.5%",
+      "precision": 0.7624,
+      "support": 595
+    },
+    "Edge-Ring": {
+      "recall": 0.9362,
+      "recall_pct": "93.6%",
+      "precision": 0.974,
+      "support": 721
+    },
+    "Loc": {
+      "recall": 0.7215,
+      "recall_pct": "72.2%",
+      "precision": 0.6117,
+      "support": 596
+    },
+    "Near-full": {
+      "recall": 1.0,
+      "recall_pct": "100.0%",
+      "precision": 0.9211,
+      "support": 35
+    },
+    "Random": {
+      "recall": 0.9283,
+      "recall_pct": "92.8%",
+      "precision": 0.9159,
+      "support": 223
+    },
+    "Scratch": {
+      "recall": 0.266,
+      "recall_pct": "26.6%",
+      "precision": 0.7034,
+      "support": 312
+    },
+    "none": {
+      "recall": 0.9336,
+      "recall_pct": "93.4%",
+      "precision": 0.8633,
+      "support": 602
+    }
+  },
+  "alert_rule": "同一 Lot 预测晶圆 ≥5 张，且某一缺陷图案占比 ≥40%（none 不触发）",
+  "alert_rule_min_wafers": 5,
+  "alert_rule_min_share_pct": "40%",
+  "alerted_lots": 170,
+  "alerted_lots_pct_of_test_lots": "9.2%",
+  "wafers_in_alerted_lots": 1262,
+  "dominant_pattern_wafers_in_alerted_lots": 1165,
+  "alerts_share_100pct_lots": 124,
+  "alerts_share_ge_80pct_lots": 146,
+  "alert_share_80pct_threshold": "80%",
+  "alert_share_100pct_label": "100%",
+  "retained_wafers_after_capping": 15263,
+  "retained_lots": 7356,
+  "train_wafers": 11346,
+  "train_lots": 5517,
+  "retained_label_counts": {
+    "Center": 2500,
+    "Donut": 555,
+    "Edge-Loc": 2500,
+    "Edge-Ring": 2500,
+    "Loc": 2500,
+    "Near-full": 149,
+    "Random": 866,
+    "Scratch": 1193,
+    "none": 2500
+  },
+  "alerts_by_dominant_pattern": [
+    {
+      "pattern": "Edge-Ring",
+      "alerted_lots": 80,
+      "pct_of_alerted_lots": "47.1%",
+      "hypothesis_process_areas_to_verify": "刻蚀/清洗的边缘效应、边缘去除工艺"
+    },
+    {
+      "pattern": "Center",
+      "alerted_lots": 43,
+      "pct_of_alerted_lots": "25.3%",
+      "hypothesis_process_areas_to_verify": "沉积/涂布均匀性、中心区域工艺参数"
+    },
+    {
+      "pattern": "Edge-Loc",
+      "alerted_lots": 15,
+      "pct_of_alerted_lots": "8.8%",
+      "hypothesis_process_areas_to_verify": "边缘清洗、夹持、对准"
+    },
+    {
+      "pattern": "Loc",
+      "alerted_lots": 14,
+      "pct_of_alerted_lots": "8.2%",
+      "hypothesis_process_areas_to_verify": "局部污染、颗粒、局部工艺异常"
+    },
+    {
+      "pattern": "Random",
+      "alerted_lots": 10,
+      "pct_of_alerted_lots": "5.9%",
+      "hypothesis_process_areas_to_verify": "随机颗粒污染、电测噪声"
+    },
+    {
+      "pattern": "Donut",
+      "alerted_lots": 7,
+      "pct_of_alerted_lots": "4.1%",
+      "hypothesis_process_areas_to_verify": "旋转涂布、边缘工艺、温场分布"
+    },
+    {
+      "pattern": "Scratch",
+      "alerted_lots": 1,
+      "pct_of_alerted_lots": "0.6%",
+      "hypothesis_process_areas_to_verify": "搬运、机械臂、清洗刷"
+    }
+  ],
+  "top_alerted_lots_by_pattern_wafers": [
+    {
+      "lot": "lot15130",
+      "dominant_pattern": "Random",
+      "wafers": 21,
+      "pattern_count": 21,
+      "share_pct": "100.0%"
+    },
+    {
+      "lot": "lot293",
+      "dominant_pattern": "Loc",
+      "wafers": 21,
+      "pattern_count": 21,
+      "share_pct": "100.0%"
+    },
+    {
+      "lot": "lot45634",
+      "dominant_pattern": "Random",
+      "wafers": 19,
+      "pattern_count": 15,
+      "share_pct": "78.9%"
+    },
+    {
+      "lot": "lot18905",
+      "dominant_pattern": "Center",
+      "wafers": 15,
+      "pattern_count": 14,
+      "share_pct": "93.3%"
+    },
+    {
+      "lot": "lot10395",
+      "dominant_pattern": "Center",
+      "wafers": 12,
+      "pattern_count": 12,
+      "share_pct": "100.0%"
+    },
+    {
+      "lot": "lot17292",
+      "dominant_pattern": "Scratch",
+      "wafers": 12,
+      "pattern_count": 12,
+      "share_pct": "100.0%"
+    },
+    {
+      "lot": "lot36781",
+      "dominant_pattern": "Center",
+      "wafers": 12,
+      "pattern_count": 12,
+      "share_pct": "100.0%"
+    },
+    {
+      "lot": "lot24235",
+      "dominant_pattern": "Center",
+      "wafers": 11,
+      "pattern_count": 11,
+      "share_pct": "100.0%"
+    },
+    {
+      "lot": "lot36633",
+      "dominant_pattern": "Center",
+      "wafers": 11,
+      "pattern_count": 11,
+      "share_pct": "100.0%"
+    },
+    {
+      "lot": "lot46117",
+      "dominant_pattern": "Edge-Loc",
+      "wafers": 11,
+      "pattern_count": 11,
+      "share_pct": "100.0%"
+    }
+  ],
+  "largest_confusions": [
+    {
+      "true": "Scratch",
+      "predicted_as": "Loc",
+      "wafers": 147,
+      "pct_of_true_class": "47.1%"
+    },
+    {
+      "true": "Loc",
+      "predicted_as": "Edge-Loc",
+      "wafers": 66,
+      "pct_of_true_class": "11.1%"
+    },
+    {
+      "true": "Edge-Loc",
+      "predicted_as": "Loc",
+      "wafers": 63,
+      "pct_of_true_class": "10.6%"
+    },
+    {
+      "true": "Loc",
+      "predicted_as": "Center",
+      "wafers": 39,
+      "pct_of_true_class": "6.5%"
+    },
+    {
+      "true": "Edge-Ring",
+      "predicted_as": "Edge-Loc",
+      "wafers": 38,
+      "pct_of_true_class": "5.3%"
+    },
+    {
+      "true": "Scratch",
+      "predicted_as": "none",
+      "wafers": 38,
+      "pct_of_true_class": "12.2%"
+    },
+    {
+      "true": "Scratch",
+      "predicted_as": "Edge-Loc",
+      "wafers": 32,
+      "pct_of_true_class": "10.3%"
+    },
+    {
+      "true": "Loc",
+      "predicted_as": "none",
+      "wafers": 27,
+      "pct_of_true_class": "4.5%"
+    }
+  ]
+}

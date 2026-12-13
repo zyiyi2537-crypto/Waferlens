@@ -1,0 +1,11 @@
+.venv/
+data/*.zip
+data/*.pkl
+data/extracted/
+data/prepared.npz
+__pycache__/
+*.log
+# Publish hygiene (2026-12-12): keep generated/private artifacts out of the public repo
+results/predictions.npz
+results/sample_grid_SYNTHETIC.png
+portfolio-draft/

@@ -1,0 +1,61 @@
+{
+  "test_wafers": 3917,
+  "macro_f1": 0.8142,
+  "per_class": {
+    "Center": {
+      "recall": 0.9331,
+      "precision": 0.9048,
+      "f1": 0.9188,
+      "support": 703
+    },
+    "Donut": {
+      "recall": 0.8,
+      "precision": 0.8739,
+      "f1": 0.8353,
+      "support": 130
+    },
+    "Edge-Loc": {
+      "recall": 0.8252,
+      "precision": 0.7624,
+      "f1": 0.7926,
+      "support": 595
+    },
+    "Edge-Ring": {
+      "recall": 0.9362,
+      "precision": 0.974,
+      "f1": 0.9547,
+      "support": 721
+    },
+    "Loc": {
+      "recall": 0.7215,
+      "precision": 0.6117,
+      "f1": 0.662,
+      "support": 596
+    },
+    "Near-full": {
+      "recall": 1.0,
+      "precision": 0.9211,
+      "f1": 0.9589,
+      "support": 35
+    },
+    "Random": {
+      "recall": 0.9283,
+      "precision": 0.9159,
+      "f1": 0.922,
+      "support": 223
+    },
+    "Scratch": {
+      "recall": 0.266,
+      "precision": 0.7034,
+      "f1": 0.386,
+      "support": 312
+    },
+    "none": {
+      "recall": 0.9336,
+      "precision": 0.8633,
+      "f1": 0.897,
+      "support": 602
+    }
+  },
+  "note": "Lot-disjoint test split. Overall accuracy intentionally not reported as a headline metric (class imbalance)."
+}

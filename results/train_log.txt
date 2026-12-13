@@ -1,0 +1,14 @@
+prepared wafers: 15263  feature dim: 59  unique lots: 7356
+  class Center: 2500
+  class Donut: 555
+  class Edge-Loc: 2500
+  class Edge-Ring: 2500
+  class Loc: 2500
+  class Near-full: 149
+  class Random: 866
+  class Scratch: 1193
+  class none: 2500
+train: 11346 wafers / 5517 lots
+test:  3917 wafers / 1839 lots
+lot overlap train/test: 0 (must be 0)
+train time: 26s
